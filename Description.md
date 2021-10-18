@@ -1,1 +1,1 @@
-This product is detecting user ip which is entered your website. Through this ip you can easily detect person geo location like country, region, timezone , city, and also ll (Latitude and Longitude) of person.
+This product is detecting user ip which is coming to your website. Through this ip you can easily detect person geo location like country, region, timezone , city, and also ll (Latitude and Longitude) of person.
