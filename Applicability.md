@@ -1,1 +1,1 @@
-ads
+You can apply this product to a lot of things. Example you can create db for ips and from that db you can ban any ip. You can also get user Latitude and Longitude with these parameters you can show exact location of person on google map or any other map provider. You can connect to different apis and you can do different interesting things.
